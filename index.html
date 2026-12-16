@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>みのり果樹園 産地直送オンラインショップ（試作）</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="demo-banner">これは試作サイトです。注文・決済は行われません。</div>
+
+  <header class="site-header">
+    <a href="#top" class="logo">🍑 みのり果樹園</a>
+    <nav class="nav">
+      <a href="#products">商品</a>
+      <a href="#subscription">定期便</a>
+      <a href="#about">農園について</a>
+      <a href="#faq">よくある質問</a>
+    </nav>
+    <button class="cart-btn" id="cartOpen" aria-label="カートを開く">🛒 <span id="cartCount">0</span></button>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-text">
+        <p class="hero-sub">山梨・長野の自社農園から</p>
+        <h1>朝どれの果物を、<br>そのまま食卓へ。</h1>
+        <p>収穫したその日に発送。市場を通さない直販だから、樹上でしっかり熟した果物をお届けします。</p>
+        <a href="#products" class="btn">旬の果物を見る</a>
+      </div>
+      <div class="hero-visual" aria-hidden="true">🍇🍑🍎<br>🍐🍊🍓</div>
+    </section>
+
+    <section class="features">
+      <div><span>🚚</span><h3>収穫当日発送</h3><p>鮮度を保つためクール便でお届け</p></div>
+      <div><span>🎁</span><h3>ギフト対応</h3><p>化粧箱・熨斗・メッセージカード無料</p></div>
+      <div><span>🌱</span><h3>減農薬栽培</h3><p>県の特別栽培基準に準拠</p></div>
+      <div><span>🛡️</span><h3>品質保証</h3><p>傷みがあれば再送・返金対応</p></div>
+    </section>
+
+    <section id="products" class="section">
+      <h2>商品一覧</h2>
+      <div class="filters" id="filters">
+        <button class="filter active" data-filter="all">すべて</button>
+        <button class="filter" data-filter="ギフト">ギフト</button>
+        <button class="filter" data-filter="家庭用">家庭用</button>
+        <button class="filter" data-filter="訳あり">訳あり</button>
+        <button class="filter" data-filter="予約">予約販売</button>
+      </div>
+      <div class="grid" id="productGrid"></div>
+    </section>
+
+    <section id="subscription" class="section sub">
+      <h2>季節のフルーツ定期便</h2>
+      <p>毎月その時期いちばんおいしい果物を、農園がセレクトしてお届けします。</p>
+      <div class="plans">
+        <div class="plan"><h3>おためし便</h3><p class="price">¥3,980<small>/月・税込・送料込</small></p><p>約1.5kg・2〜3人向け</p><button class="btn add" data-id="sub-s">申し込む</button></div>
+        <div class="plan featured"><h3>ファミリー便</h3><p class="price">¥5,980<small>/月・税込・送料込</small></p><p>約3kg・4人家族向け</p><button class="btn add" data-id="sub-m">申し込む</button></div>
+      </div>
+      <p class="note">※ 毎月25日締め、翌月上旬発送。いつでも解約できます。</p>
+    </section>
+
+    <section id="about" class="section about">
+      <h2>農園について</h2>
+      <div class="about-grid">
+        <div class="about-visual" aria-hidden="true">👩‍🌾</div>
+        <div>
+          <p>みのり果樹園は、山梨県笛吹市と長野県中野市で桃・ぶどう・りんごを育てる家族経営の農園です（※試作用の架空の農園です）。</p>
+          <p>糖度センサーで1玉ずつ確認し、基準を満たしたものだけを「秀品」としてお届けしています。形や小さな傷で市場に出せない果物は「訳あり」として手ごろな価格でご提供しています。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <h2>配送・お支払い・よくある質問</h2>
+      <details><summary>送料はいくらですか？</summary><p>全国一律 ¥900（北海道・沖縄 ¥1,500）。1万円以上のご注文で送料無料です。</p></details>
+      <details><summary>お届け日は指定できますか？</summary><p>収穫時期の範囲内で、ご希望日をご注文フォームに記入いただけます。天候により前後する場合があります。</p></details>
+      <details><summary>支払い方法は？</summary><p>クレジットカード、コンビニ払い、代金引換（本番運用時の想定）。</p></details>
+      <details><summary>届いた果物が傷んでいました</summary><p>到着後2日以内に写真を添えてご連絡ください。再送または返金いたします。</p></details>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>みのり果樹園（試作） ｜ <a href="#">特定商取引法に基づく表記</a> ｜ <a href="#">プライバシーポリシー</a></p>
+    <p>© 2026 Minori Orchard (demo)</p>
+  </footer>
+
+  <!-- カート -->
+  <aside class="drawer" id="cartDrawer" aria-hidden="true">
+    <div class="drawer-head"><h2>カート</h2><button id="cartClose" aria-label="閉じる">✕</button></div>
+    <div id="cartItems"></div>
+    <div class="cart-summary">
+      <p>小計 <span id="subtotal">¥0</span></p>
+      <p>送料 <span id="shipping">¥0</span></p>
+      <p class="total">合計 <span id="total">¥0</span></p>
+      <button class="btn block" id="toCheckout">ご注文手続きへ</button>
+    </div>
+  </aside>
+  <div class="overlay" id="overlay"></div>
+
+  <!-- 注文フォーム（デモ） -->
+  <dialog id="checkout">
+    <form method="dialog" id="checkoutForm">
+      <h2>ご注文情報（デモ）</h2>
+      <label>お名前<input name="name" required></label>
+      <label>メールアドレス<input type="email" name="email" required></label>
+      <label>お届け先住所<input name="address" required></label>
+      <label>お届け希望日<input type="date" name="date"></label>
+      <label>熨斗<select name="noshi"><option>なし</option><option>御歳暮</option><option>御中元</option><option>御礼</option><option>内祝</option></select></label>
+      <label>メッセージカード<textarea name="message" rows="2"></textarea></label>
+      <p class="note">※ 試作のため、入力内容はどこにも送信・保存されません。</p>
+      <div class="dialog-actions">
+        <button type="button" class="btn ghost" id="checkoutCancel">戻る</button>
+        <button type="submit" class="btn" value="ok">注文を確定する（デモ）</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div class="toast" id="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>
